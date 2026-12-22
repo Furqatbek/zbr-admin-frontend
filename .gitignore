@@ -12,6 +12,13 @@ dist
 dist-ssr
 *.local
 
+# Local env files. .env.example and .env.production are intentionally tracked:
+# they hold public build-time config (API/WS URLs compiled into the bundle),
+# not secrets. A real secret belongs in the host's env settings, never here.
+.env
+.env.local
+.env.*.local
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
